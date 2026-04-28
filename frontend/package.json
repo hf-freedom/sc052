@@ -1,0 +1,16 @@
+{
+  "name": "digital-asset-frontend",
+  "version": "1.0.0",
+  "description": "数字资产授权系统前端",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["digital", "asset", "authorization"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
